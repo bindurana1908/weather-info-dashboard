@@ -1,38 +1,159 @@
-.App {
-  text-align: center;
+
+/* ==============================
+   GLOBAL STYLES
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+    background: #09090b;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* ==============================
+   MAIN APP CONTAINER
+================================ */
+
+.app-container {
+    width: 100%;
+    max-width: 840px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 28px 20px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* ==============================
+   HEADER
+================================ */
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
 }
 
-.App-link {
-  color: #61dafb;
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.weather-logo {
+    width: 36px;
+    height: 36px;
+    background: #2879ed;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.brand h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.brand small {
+    display: block;
+    color: #71717a;
+    font-size: 10px;
+    margin-top: 2px;
+}
+
+/* ==============================
+   TEMPERATURE TOGGLE
+================================ */
+
+.temperature-toggle {
+    display: flex;
+    align-items: center;
+    background: #18181b;
+    border: 1px solid #303034;
+    border-radius: 30px;
+    padding: 4px;
+}
+
+.temperature-toggle button {
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #a1a1aa;
+    padding: 8px 15px;
+    border-radius: 25px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.temperature-toggle button:hover {
+    color: white;
+}
+
+.temperature-toggle button.active {
+    background: #3f3f46;
+    color: #ffffff;
+    font-weight: 600;
+}
+.status-message
+{
+   padding: 30px;
+   text-align: center;
+   font-size: 1.8rem;
+   color: green;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .app-container {
+        padding: 24px 16px;
+    }
+
+    .brand h1 {
+        font-size: 21px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .app-container {
+        padding: 20px 14px;
+    }
+
+    .app-header {
+        margin-bottom: 22px;
+    }
+
+    .weather-logo {
+        width: 32px;
+        height: 32px;
+        font-size: 18px;
+    }
+
+    .brand h1 {
+        font-size: 19px;
+    }
+
+    .temperature-toggle button {
+        padding: 7px 11px;
+        font-size: 12px;
+    }
+
+   
 }

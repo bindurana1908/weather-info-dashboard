@@ -1,0 +1,156 @@
+
+/* Main Search Container */
+.city-search-container {
+    width: 100%;
+    position: relative;
+    margin-top: 25px;
+}
+
+/* Search Bar */
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #18181b;
+    border: 1px solid #35353b;
+    border-radius: 14px;
+    padding: 8px 10px 8px 16px;
+    transition: border-color 0.2s ease;
+}
+
+.search-bar:focus-within {
+    border-color: #3b82f6;
+}
+
+.search-icon {
+    color: #a1a1aa;
+    font-size: 22px;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 15px;
+    padding: 10px 0;
+}
+
+.search-bar input::placeholder {
+    color: #71717a;
+}
+
+/* Search Button */
+.search-button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.search-button:hover {
+    background: #1d4ed8;
+}
+
+/* Loading */
+.search-loading {
+    color: #a1a1aa;
+    font-size: 13px;
+}
+
+/* City Suggestions Dropdown */
+.city-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 8px;
+    background: #202024;
+    border: 1px solid #35353b;
+    border-radius: 12px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.city-suggestions li {
+    padding: 12px;
+    color: #e4e4e7;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.city-suggestions li:hover {
+    background: #303039;
+}
+
+/* Popular Cities */
+.popular-cities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+/* City Chips */
+.city-chip,
+.location-button {
+    background: #18181b;
+    color: #d4d4d8;
+    border: 1px solid #35353b;
+    border-radius: 30px;
+    padding: 9px 16px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.city-chip:hover,
+.location-button:hover {
+    background: #27272a;
+    border-color: #3b82f6;
+    color: #ffffff;
+}
+
+/* Location Button */
+.location-button {
+    color: #60a5fa;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .search-bar {
+        gap: 8px;
+        padding: 6px 8px 6px 12px;
+    }
+
+    .search-bar input {
+        font-size: 13px;
+    }
+
+    .search-button {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .popular-cities {
+        gap: 7px;
+    }
+
+    .city-chip,
+    .location-button {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+}
